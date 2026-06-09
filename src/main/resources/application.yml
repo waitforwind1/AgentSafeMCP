@@ -1,1 +1,26 @@
-spring.application.name=AgentSafeMcp
+spring:
+  application:
+    name: AgentSafeMcp
+  ai:
+    mcp:
+      server:
+        name: agentSafeMcp
+        version: 1.0.0
+        enabled: true
+        type: sync
+        instructions: "AgentSafe MCP provides lightweight security audit tools for AI agents,
+          including MCP tool risk analysis, prompt injection scanning,
+          and secret leakage detection."
+        capabilities:
+          tool: true
+          resource: false
+          prompt: false
+          completion: false
+
+  main:
+    web-application-type: servlet
+
+server:
+  port: 8090
+
+
